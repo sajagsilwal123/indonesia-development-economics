@@ -6,3 +6,8 @@ __pycache__/
 .env.*
 !.env.example
 *.part
+.mplconfig/
+.jupyter_runtime/
+.ipython/
+.pytest_cache/
+.ipynb_checkpoints/
