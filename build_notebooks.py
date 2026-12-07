@@ -1,4 +1,4 @@
-"""Create or execute the six thin, explanatory research notebooks."""
+"""Build or run six notebooks for a quick first look at the data."""
 import argparse
 import os
 from pathlib import Path
@@ -18,88 +18,52 @@ config = configuration()
 
 def build():
     definitions = [
-        ('01_data_collection', 'Data collection and source verification',
-         r'''We use PWT 11.0 and a single WDI vintage. PWT supplies output, capital,
-employment, factor shares, productivity, depreciation, human capital and population.
-WDI supplies national savings, investment, real GDP per capita and national/international
-poverty. Definitions come from the publisher's workbook Legend and WDI indicator metadata.
-PWT dollars are 2021-based; WDI income is in constant 2015 US dollars. Levels are never
-spliced. Offline collection verifies immutable cached inputs without contacting a server.
-The PWT mirror is accepted only because it matches the publisher's official SHA-1.
-Missing documents and precise manual acquisition instructions remain explicit.''',
+        ('01_data_collection', 'Get the data',
+         '''Check the saved data from Penn World Table and the World Bank.
+PWT covers output, capital and workers; the World Bank adds income per person,
+investment, savings and poverty. The tables below show what each variable means.
+This notebook uses the included files, so it works offline.''',
          ["from src.data_collection import collect, verify_pwt\nmanifest = collect(config, offline=True)\ndisplay(pd.DataFrame(manifest)[['file', 'url', 'sha256']])\ndisplay(verify_pwt(config))",
-          "display(pd.read_csv(ROOT / 'data/metadata/pwt_data_dictionary.csv'))\ndisplay(pd.read_csv(ROOT / 'data/metadata/wdi_data_dictionary.csv')[['variable','indicator','definition']])\ndisplay(Markdown((ROOT / 'outputs/reports/DATA_AVAILABILITY.md').read_text()))"]),
-        ('02_data_preprocessing', 'Calendar-aware preprocessing and survey consistency',
-         r'''For a series $x_t$, growth is $\Delta\ln x_t=\ln(x_t/x_{t-1})$.
-Both levels must be positive, observed and exactly one calendar year apart. Missing levels
-remain missing; a multi-year gap is never treated as annual growth. Country-year keys must
-be unique, units are standardized and investment/savings percentages become fractions.
-National poverty levels for baseline OLS start in 2006 to retain March survey timing.
-Earlier observations remain available descriptively. WDI's one-decimal values are checked
-against independent BPS March releases within their rounding tolerance. Survey redesigns
-and full-year GDP versus March poverty remain limitations.''',
+          "display(pd.read_csv(ROOT / 'data/metadata/pwt_data_dictionary.csv'))\ndisplay(pd.read_csv(ROOT / 'data/metadata/wdi_data_dictionary.csv')[['variable','indicator','definition']])"]),
+        ('02_data_preprocessing', 'Clean and check the data',
+         '''Keep Indonesia's yearly data and check for missing values and duplicates.
+Calculate growth only when the previous year's value is available; leave missing
+poverty values blank. The poverty regression uses March surveys from 2006 onward
+to keep survey timing consistent.''',
          ["from src.preprocessing import preprocess, log_growth\nframe, coverage = preprocess(config)\ndisplay(coverage)\ndisplay(frame.tail(12))",
           "display(pd.read_csv(ROOT / 'data/metadata/poverty_reference_audit.csv'))\nassert not frame.year.duplicated().any()\nassert frame.countrycode.eq('IDN').all()\nprint('No duplicates; missing poverty was not interpolated.')"]),
-        ('03_descriptive_analysis', 'Historical development and descriptive evidence',
-         r'''Descriptive evidence establishes the observed scale and timing of Indonesia's
-growth and poverty reduction without imposing a causal interpretation. PWT GDP is total
-real output, while WDI GDP per capita divides output by the population. Capital per worker
-uses employment rather than total population. National savings and domestic investment
-are distinct in an open economy. Percentage-point poverty changes differ from relative
-percentage changes. Crisis shading identifies 1997–1999 and 2020–2021, and does not itself
-estimate an effect.''',
+        ('03_descriptive_analysis', 'Look at the trends',
+         '''Plot output, income per person, capital per worker, investment and poverty.
+Look for changes around the Asian financial crisis and COVID-19, shown by shaded
+areas. These charts give a first look at how Indonesia has changed over time.''',
          ["from src.preprocessing import preprocess\nfrom src.descriptive_analysis import descriptive_statistics\nframe, _ = preprocess(config)\ndisplay(descriptive_statistics(frame, config['historical_start']))",
           "for name in ['real_gdp', 'real_gdp_per_capita', 'capital_per_worker', 'investment_and_savings']:\n    display(Image(filename=str(ROOT / 'outputs/figures/descriptive' / (name+'.png'))))\ndisplay(Image(filename=str(ROOT / 'outputs/figures/poverty/indexed_income_poverty.png')))"] ),
-        ('04_solow_growth_model', 'Solow model, growth accounting and conditional scenarios',
-         r'''The standard production function is $Y=K^\alpha(AL)^{1-\alpha}$.
-Writing $Z=A^{1-\alpha}$ yields
-$\Delta\ln Y=\alpha\Delta\ln K+(1-\alpha)\Delta\ln L+\Delta\ln Z$.
-The residual is defined by subtraction and is not a pure innovation measure.
-$g_A=g_Z/(1-\alpha)$. Baseline $\alpha$ is the 2000–2019 average capital share;
-all other parameters use the same complete calibration years. The published PWT
-TFP series adjusts inputs differently, so equality is not expected.
+        ('04_solow_growth_model', 'What drives growth?',
+         '''Split GDP growth into capital, workers and a productivity residual.
+The residual is what those two inputs do not explain; it is not just technology.
 
-For $k=K/(AL)$, $y=k^\alpha$ and $\dot k=sk^\alpha-(n+g+\delta)k$.
-If $0<s<1$, $0<\alpha<1$ and $n+g+\delta>0$,
-$k^*=[s/(n+g+\delta)]^{1/(1-\alpha)}$, $y^*=(k^*)^\alpha$ and
-$c^*=(1-s)y^*$. Initial capital is half the baseline steady state, with $A(0)=1$.
-Normalized units are theoretical, not observed dollars. Solve_ivp simulates six
-conditional scenarios over 50 years. $Y/L=e^{gt}k^\alpha$ grows at $g$ in the long run.
-Higher investment changes levels and transitional growth; it does not permanently
-increase the standard model's long-run worker-output growth rate.''',
+Use 2000–2019 averages to set up the Solow model, then try six 50-year scenarios.
+Compare investment, productivity growth and depreciation changes. These are
+what-if examples in model units, not forecasts. Higher investment raises the
+long-run output level; productivity growth sets the long-run growth rate per worker.''',
          ["from src.preprocessing import preprocess\nfrom src.solow_model import calibrate, steady_state, scenario_analysis, drift\nfrom src.growth_accounting import account, period_table\nframe, _ = preprocess(config)\nparams, details = calibrate(frame, config['calibration']['baseline'])\ngrowth = account(frame, params.alpha, config['historical_start'], config['solow_end'])\ndisplay(params, details, period_table(growth))\nss = steady_state(params)\ndisplay(ss)\nassert abs(drift(ss['k_star'], params)) < 1e-12\npaths, scenarios = scenario_analysis(params, config)\ndisplay(scenarios)",
           "display(pd.read_csv(ROOT / 'outputs/tables/parameter_calibration.csv'))\nfor name in ['period_growth_decomposition', 'tfp_comparison', 'steady_state', 'scenario_comparison', 'worker_output']:\n    display(Image(filename=str(ROOT / 'outputs/figures/solow' / (name+'.png'))))"]),
-        ('05_growth_poverty_regression', 'Growth–poverty OLS, diagnostics and robustness',
-         r'''Estimate $\Delta\ln P_t=\beta_0+\beta_1\Delta\ln y_t+\varepsilon_t$
-with positive consecutive national poverty and real GDP-per-capita levels. Here $y$
-is income per capita, not effective-worker output. A 1% income rise is associated
-with approximately $\beta_1$% relative poverty change, not $\beta_1$ percentage points.
-Conventional OLS tests $H_0:\beta_1=0$ against $H_1:\beta_1<0$ using the lower-tail
-Student t probability. Two-sided p-values and 95% intervals are also reported.
+        ('05_growth_poverty_regression', 'Does growth go with lower poverty?',
+         '''Compare yearly changes in income per person and poverty using a simple OLS line.
+A negative coefficient means higher income growth tends to go with falling poverty.
+It describes a relative percentage change, not a percentage-point change.
 
-HC3 and HAC change covariance estimates but not coefficients. HAC lag length is
-$\lfloor4(N/100)^{2/9}\rfloor$ (at least one), with finite-sample correction and t inference.
-Pre-2020 and excluding-2020/2021 samples are prespecified; differences are calculated
-before exclusions. An international $3.00/day (2021 PPP) series is an exploratory check
-within the same vintage, with incomplete WDI survey-round metadata.
-
-ADF, Breusch–Pagan, Durbin–Watson, Breusch–Godfrey and residual influence diagnostics
-have limited small-sample power. Jarque–Bera is skipped below 20 observations.
-Cook's D flags are not deletion rules. High leverage can make HC3 much less precise
-than conventional inference; significance must be assessed across the actual checks.
-Omitted distribution, employment, prices and welfare programmes, endogeneity and March
-survey/full-year GDP timing prevent causal interpretations.''',
+Check whether the result holds with different samples and uncertainty estimates.
+Pay attention to unusual years such as 2020. This is a small sample and shows
+an association, not proof that growth caused the poverty change.''',
          ["from src.preprocessing import preprocess\nfrom src.poverty_regression import analyse\nframe, _ = preprocess(config)\nresults = analyse(frame, config)\nprint(results['baseline'].summary())\ndisplay(results['coefficients'])\ndisplay(results['diagnostics'])\ndisplay(results['sample'][['year','poverty_growth','income_growth','cooks_distance','leverage']])",
           "for name in ['growth_poverty_regression', 'robustness_coefficients', 'residual_analysis', 'residual_distribution', 'cooks_distance']:\n    display(Image(filename=str(ROOT / 'outputs/figures/poverty' / (name+'.png'))))"]),
-        ('06_results_summary', 'Verified findings and presentation narrative',
-         r'''The generated findings below distinguish observed history, accounting identities,
-conditional theoretical scenarios and statistical associations. The seven-slide narrative
-is designed for approximately 8–10 minutes. Conventional statistical significance is
-insufficient when robust covariance and subsample results reveal sensitivity. Policy
-discussion remains conditional because neither model identifies the effects of specific
-interventions. The bibliography is generated from verified Crossref DOI records.''',
-         ["display(Markdown((ROOT / 'outputs/reports/EMPIRICAL_FINDINGS.md').read_text()))",
-          "display(Markdown((ROOT / 'outputs/reports/PRESENTATION_SUMMARY.md').read_text()))\ndisplay(Markdown((ROOT / 'references/BIBLIOGRAPHY.md').read_text()))"]),
+        ('06_results_summary', 'Quick takeaways',
+         '''Bring together the main growth results and the growth–poverty link.
+Treat these as early findings: focus on the size of the changes and whether the
+poverty result is stable across checks. The detailed reports remain in `outputs/reports/`.''',
+         ["import json\nsummary = json.loads((ROOT / 'outputs/reports/empirical_results.json').read_text())\ndisplay(Markdown(f\"\"\"### Growth at a glance (1970–2023)\n- Average annual GDP growth: **{summary['gdp_log_growth_pct']:.2f}%**, using log changes.\n- Contributions: capital **{summary['capital_contribution_log_pp']:.2f}**, workers **{summary['labour_contribution_log_pp']:.2f}**, productivity residual **{summary['tfp_contribution_log_pp']:.2f}** log percentage points.\n\n### Growth and poverty\n- Estimated poverty elasticity: **{summary['baseline_poverty_elasticity']:.2f}**, based on **{summary['regression_n']}** yearly changes.\n- Roughly, 1% higher income per person goes with a **{abs(summary['baseline_poverty_elasticity']):.2f}% {'fall' if summary['baseline_poverty_elasticity'] < 0 else 'rise'}** in the poverty rate, relative to its starting level.\n\"\"\"))",
+          "comparison = pd.read_csv(ROOT / 'outputs/tables/regression_academic.csv')\ndisplay(comparison[['Specification', 'Elasticity', '95% CI', 'N']])\ndisplay(Markdown('The ranges show uncertainty around each estimate. If a range crosses zero, the direction is less clear. Here, HC3 and both national subsample ranges cross zero, so the poverty link should be treated as tentative. These comparisons do not establish cause and effect.'))"]),
     ]
     (ROOT / 'notebooks').mkdir(exist_ok=True)
     for name, title, explanation, cells in definitions:
