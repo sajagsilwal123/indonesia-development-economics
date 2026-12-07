@@ -158,8 +158,7 @@ def test_generated_artifacts():
         for suffix in ['csv', 'xlsx', 'tex']:
             assert (ROOT / 'outputs/tables' / f'{stem}.{suffix}').stat().st_size > 20
     for category, stem in [('solow', 'steady_state'), ('poverty', 'growth_poverty_regression'), ('descriptive', 'real_gdp')]:
-        for suffix in ['png', 'svg', 'pdf']:
-            assert (ROOT / 'outputs/figures' / category / f'{stem}.{suffix}').stat().st_size > 1000
+        assert (ROOT / 'outputs/figures' / category / f'{stem}.png').stat().st_size > 1000
 
 def test_notebook_outputs_have_no_errors():
     import nbformat

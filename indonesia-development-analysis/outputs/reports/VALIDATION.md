@@ -6,7 +6,7 @@ Validation completed on 7 December 2026 using Python 3.13.3 and the pinned envir
 
 `python main.py` completed successfully using the downloaded cache. `python main.py --offline` also completed successfully, including all figures, tables, regressions, scenarios and generated research reports. The complete offline command requires no external network calls.
 
-An independent SHA-256 comparison of the cleaned data, all numerical CSV tables and simulated trajectories confirms byte-for-byte equality across normal cached and offline executions. See `reproducibility_check.json` for the exact count and the preceding `reproducibility_baseline.json` for the compared hashes. PDF and Excel containers may include creation metadata, so equality is assessed on their numerical CSV counterparts rather than binary export timestamps.
+An independent SHA-256 comparison of the cleaned data, all numerical CSV tables and simulated trajectories confirms byte-for-byte equality across normal cached and offline executions. See `reproducibility_check.json` for the exact count and the preceding `reproducibility_baseline.json` for the compared hashes. Excel containers may include creation metadata, so equality is assessed on their numerical CSV counterparts rather than binary export timestamps.
 
 ## Automated tests
 
@@ -30,7 +30,9 @@ All six notebooks executed successfully through nbclient using the same interpre
 
 ## Artifact and visual checks
 
-There are 24 research chart designs and 10 presentation variants, each in PNG (300 DPI), SVG and PDF: **102 figure files**. Tables are exported to CSV, Excel and LaTeX. The historical decomposition and coefficient-comparison presentation figures were visually inspected for negative stacking, totals, confidence intervals, labels and source footers. Additional figures use the same shared export/layout function.
+There are 24 research chart designs and 10 presentation variants, each in PNG (300 DPI): **34 figure files**. Following the PNG-only cleanup, PDF and SVG chart copies were removed and the shared exporter generates only PNG. Tables are exported to CSV, Excel and LaTeX. The historical decomposition and coefficient-comparison presentation figures were visually inspected for negative stacking, totals, confidence intervals, labels and source footers. Additional figures use the same shared export/layout function.
+
+After the cleanup, the targeted artifact test passed. A direct exporter smoke check produced only the research PNG and presentation PNG; a directory check confirmed 34 PNG charts and zero PDF/SVG chart copies.
 
 ## Explicit limitations and retained warnings
 

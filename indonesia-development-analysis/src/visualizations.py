@@ -1,4 +1,4 @@
-"""Research graphics in PNG (300 dpi), SVG, PDF, plus selected slide variants."""
+"""Research graphics in PNG (300 dpi), plus selected slide variants."""
 import os
 os.environ.setdefault('MPLCONFIGDIR', str(__import__('pathlib').Path(__file__).resolve().parents[1] / '.mplconfig'))
 import matplotlib
@@ -17,15 +17,13 @@ def style():
                          'axes.labelsize': 11, 'axes.spines.top': False, 'axes.spines.right': False,
                          'axes.prop_cycle': plt.cycler(color=COLORS), 'figure.facecolor': 'white',
                          'axes.facecolor': 'white', 'savefig.facecolor': 'white',
-                         'axes.grid': True, 'grid.alpha': .16, 'grid.linewidth': .6,
-                         'svg.fonttype': 'none'})
+                         'axes.grid': True, 'grid.alpha': .16, 'grid.linewidth': .6})
 
 def finish(fig, config, category, name, source, sample, presentation=False):
     fig.text(.07, .018, f'Source: {source}  |  Sample: {sample}', fontsize=8, color='#52606D', va='bottom')
     fig.tight_layout(rect=(0, .07, 1, 1))
     folder = config['paths']['outputs'] / 'figures' / category
-    for ext in ['png', 'svg', 'pdf']:
-        fig.savefig(folder / f'{name}.{ext}', dpi=300, bbox_inches='tight')
+    fig.savefig(folder / f'{name}.png', dpi=300, bbox_inches='tight')
     if presentation:
         for axis in fig.axes:
             axis.title.set_fontsize(19)
@@ -33,8 +31,7 @@ def finish(fig, config, category, name, source, sample, presentation=False):
             axis.xaxis.label.set_fontsize(13)
             axis.yaxis.label.set_fontsize(13)
         fig.set_size_inches(11.7, 6.6)
-        for ext in ['png', 'svg', 'pdf']:
-            fig.savefig(folder / f'{name}_presentation.{ext}', dpi=300, bbox_inches='tight')
+        fig.savefig(folder / f'{name}_presentation.png', dpi=300, bbox_inches='tight')
     plt.close(fig)
 
 def crisis(axis):

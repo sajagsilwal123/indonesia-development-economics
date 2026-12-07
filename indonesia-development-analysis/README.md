@@ -82,7 +82,7 @@ references/            DOI-verified bibliography and report source template
 tests/                 mathematical, data, regression and artifact checks
 ```
 
-The pipeline exports **24 research charts plus 10 presentation variants** (34 figures total), each as 300-DPI PNG, SVG and PDF. Tables export to CSV, XLSX and LaTeX. All figures display source and sample information, white backgrounds, consistent colors and units. Period decomposition handles negative stacked contributions. Scenario output and consumption trajectories use model units; worker-output paths use a common starting index. Regression bands are confidence intervals for the conditional fitted **mean**, not prediction intervals for individual observations.
+The pipeline exports **24 research charts plus 10 presentation variants** (34 figures total), each as a 300-DPI PNG only. Tables export to CSV, XLSX and LaTeX. All figures display source and sample information, white backgrounds, consistent colors and units. Period decomposition handles negative stacked contributions. Scenario output and consumption trajectories use model units; worker-output paths use a common starting index. Regression bands are confidence intervals for the conditional fitted **mean**, not prediction intervals for individual observations.
 
 ## Validation and interpretation
 

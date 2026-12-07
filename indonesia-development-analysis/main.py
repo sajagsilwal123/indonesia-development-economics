@@ -66,7 +66,7 @@ def run(config=None, offline=False, figures=True):
                          'Growth years': f'{slope.first_growth_year}–{slope.last_growth_year}'})
     export_table(pd.DataFrame(academic), 'regression_academic', c)
     if figures:
-        logging.info('Exporting research and presentation figures (PNG/SVG/PDF)')
+        logging.info('Exporting research and presentation figures (PNG only)')
         from src.visualizations import style, descriptive_figures, solow_figures, poverty_figures
         style()
         descriptive_figures(frame, c)
