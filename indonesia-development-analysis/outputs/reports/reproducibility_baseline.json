@@ -1,0 +1,19 @@
+{
+  "outputs/tables/growth_accounting_alpha_one_third.csv": "302e4fa2a6b08a32264bbf61e583e8f795c9afc7128db48d2e72183445f3758a",
+  "outputs/tables/regression_influence.csv": "fc22fc6efe42001e40990b4aaa3528bb7dd1e44529236d8a52e626e43aa033bf",
+  "outputs/tables/parameter_calibration.csv": "2f25121359ff04bbce01f077b05844a595e487a83ffd554fcf2d372e13cb24d9",
+  "outputs/tables/historical_growth_decomposition.csv": "7a0738f1df92b1260c077e558084fff27b610bb1769bcf25241efbe386d42dee",
+  "outputs/tables/regression_academic.csv": "6fe79e5f32af4b4826991e7566d2835cf902c4006e4c0ca5ffde7e525da1f061",
+  "outputs/tables/steady_states.csv": "2915add144766faa6f12aeb79326018b108a9ce7eab3e8b69e8d27e34d3de987",
+  "outputs/tables/data_coverage.csv": "560afaaf66728cc86fa94733568c524f4fb4ae7680aefcc8d37df7c11db5a3de",
+  "outputs/tables/regression_diagnostics.csv": "4919f70bf67869847b6c82f129524319f9eb75478bc82b5e78511b882327f8ea",
+  "outputs/tables/regression_coefficients.csv": "a4fe24ce0ed97ea7c0c22dff74b6b1e72098fa32220492bf674811f59fe5f3d8",
+  "outputs/tables/descriptive_statistics.csv": "48788ace6d854c128c6c9d14f476b60863df1db276667ec2e8e2607c40f455a5",
+  "outputs/tables/scenario_comparison.csv": "fbe6c6ab1d443e90a37d1eb8d159c11062a917ae0d6378ddb36e3b7f993c1f1c",
+  "outputs/tables/annual_growth_accounting.csv": "c902dd7162ce02dd09546d84c4d9ea1e5933e66373e031325aedd3d1fc25ec9d",
+  "data/processed/regression_sample.csv": "adf0988db471605c2ac102cf34c23b41befdee6db9a643bb3a9dc426b0e80e2a",
+  "data/processed/indonesia_annual.csv": "e08cdd26e4c5771450c11c52010a27261ec93d83c692db07f3f7ce889fbe4438",
+  "data/processed/pwt_indonesia_original_units.csv": "2d788a1091dbbbe0eb20ef1e47efbeb2ed5a98c9140e613e6ed93f9e82aff420",
+  "data/processed/international_regression_sample.csv": "6ae7da169fae7085a6159bc5a9b616e410b13cb7ad068ab7752593768d79f5b9",
+  "outputs/simulations/solow_trajectories.csv": "01a118c1ce9a4c971a0295072182b1b16af8124d19ed658af16f3f6f83849c49"
+}

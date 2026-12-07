@@ -1,0 +1,8 @@
+{
+  "url": "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.KD?format=json",
+  "resolved_url": "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.KD?format=json",
+  "retrieved_utc": "2026-12-07T01:21:42.692067+00:00",
+  "sha256": "46689488cd435920647264ede1bfb2d4b51b09800fb36f3d3b1422a0b11ea49d",
+  "bytes": 1100,
+  "last_modified": "Sun, 06 Dec 2026 09:33:36 GMT"
+}

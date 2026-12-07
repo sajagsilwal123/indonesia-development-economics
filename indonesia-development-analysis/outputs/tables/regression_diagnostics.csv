@@ -1,0 +1,9 @@
+test,statistic,p_value,details
+ADF: poverty_national,-2.5265756600081057,0.10914134098839162,Constant; AIC up to 2 lags; selected=0; effective N=18; low small-sample power.
+ADF: gdp_pc,-1.107609277770236,0.712027892995078,Constant; AIC up to 2 lags; selected=0; effective N=18; low small-sample power.
+ADF: poverty_growth,-2.7303545756478247,0.0689312733457122,Constant; AIC up to 2 lags; selected=0; effective N=18; low small-sample power.
+ADF: income_growth,-3.5842113027283213,0.006070147594464398,Constant; AIC up to 2 lags; selected=0; effective N=18; low small-sample power.
+Breusch–Pagan LM,0.2199904345422884,0.639047206866267,F=0.1991; F p=0.661
+Durbin–Watson,1.8076113388762913,,Descriptive; no standalone p-value.
+Breusch–Godfrey LM(1),0.12474242250069623,0.7239468040161066,Annual lag 1; F=0.1057; F p=0.7493
+Jarque–Bera,,,Not run: fewer than 20 observations.

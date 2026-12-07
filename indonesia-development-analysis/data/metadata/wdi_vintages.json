@@ -1,0 +1,47 @@
+[
+  {
+    "indicator": "NY.GNS.ICTR.ZS",
+    "page": 1,
+    "pages": 1,
+    "per_page": 20000,
+    "total": 66,
+    "sourceid": "2",
+    "lastupdated": "2026-11-11"
+  },
+  {
+    "indicator": "NE.GDI.TOTL.ZS",
+    "page": 1,
+    "pages": 1,
+    "per_page": 20000,
+    "total": 66,
+    "sourceid": "2",
+    "lastupdated": "2026-11-11"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "page": 1,
+    "pages": 1,
+    "per_page": 20000,
+    "total": 66,
+    "sourceid": "2",
+    "lastupdated": "2026-11-11"
+  },
+  {
+    "indicator": "SI.POV.NAHC",
+    "page": 1,
+    "pages": 1,
+    "per_page": 20000,
+    "total": 66,
+    "sourceid": "2",
+    "lastupdated": "2026-11-11"
+  },
+  {
+    "indicator": "SI.POV.DDAY",
+    "page": 1,
+    "pages": 1,
+    "per_page": 20000,
+    "total": 66,
+    "sourceid": "2",
+    "lastupdated": "2026-11-11"
+  }
+]

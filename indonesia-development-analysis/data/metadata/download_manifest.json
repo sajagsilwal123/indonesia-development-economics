@@ -1,0 +1,187 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/digobaptistagarcia/penn-world-economy-analysis/main/pwt110.xlsx",
+    "retrieved_utc": "2026-12-07T01:26:27.408135+00:00",
+    "sha256": "7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3",
+    "note": "Mirror bytes verified against official Dataverse version 2.0 SHA-1 f6045409aae2b7e468ba7e97952cbd7cd530a9eb",
+    "file": "data/raw/pwt110.xlsx"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS?format=json&per_page=20000&footnote=y",
+    "resolved_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS?format=json&per_page=20000&footnote=y",
+    "retrieved_utc": "2026-12-07T01:21:42.768031+00:00",
+    "sha256": "cb36c433a9696b6d0eecc63eb0b4815118a0b037a7798dbc9ad1be685eafe2ba",
+    "bytes": 15930,
+    "last_modified": "Mon, 07 Dec 2026 01:21:42 GMT",
+    "file": "data/raw/wdi_NE.GDI.TOTL.ZS.json"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.KD?format=json&per_page=20000&footnote=y",
+    "resolved_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.PCAP.KD?format=json&per_page=20000&footnote=y",
+    "retrieved_utc": "2026-12-07T01:21:42.175274+00:00",
+    "sha256": "9bbd295cf9b8f0ec43e2b126521c0b571691cb458e9874c2143acde7736e8dd4",
+    "bytes": 15919,
+    "last_modified": "Mon, 07 Dec 2026 01:21:41 GMT",
+    "file": "data/raw/wdi_NY.GDP.PCAP.KD.json"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GNS.ICTR.ZS?format=json&per_page=20000&footnote=y",
+    "resolved_url": "https://api.worldbank.org/v2/country/IDN/indicator/NY.GNS.ICTR.ZS?format=json&per_page=20000&footnote=y",
+    "retrieved_utc": "2026-12-07T01:21:42.116161+00:00",
+    "sha256": "6fad80ba96b090ea3e0a8bebf0622b546f4bd6214958568a110f463e5247c20e",
+    "bytes": 15018,
+    "last_modified": "Mon, 07 Dec 2026 01:21:41 GMT",
+    "file": "data/raw/wdi_NY.GNS.ICTR.ZS.json"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/IDN/indicator/SI.POV.DDAY?format=json&per_page=20000&footnote=y",
+    "resolved_url": "https://api.worldbank.org/v2/country/IDN/indicator/SI.POV.DDAY?format=json&per_page=20000&footnote=y",
+    "retrieved_utc": "2026-12-07T01:22:31.151703+00:00",
+    "sha256": "9f061e69bb5d53d2fdd0f43b2183af309d6988fd13f2f14ed6e4ec0946b37368",
+    "bytes": 19474,
+    "last_modified": "Mon, 07 Dec 2026 01:22:30 GMT",
+    "file": "data/raw/wdi_SI.POV.DDAY.json"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/IDN/indicator/SI.POV.NAHC?format=json&per_page=20000&footnote=y",
+    "registered_utc": "2026-12-07T01:21:41.352411+00:00",
+    "retrieved_utc": null,
+    "sha256": "a95b17a6c3899a8748014a7529a35141ed64ca786147f9961c777b53f39d6368",
+    "note": "Existing official file registered; original download time unknown.",
+    "file": "data/raw/wdi_SI.POV.NAHC.json"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1016%2FS0305-750X%2801%2900072-9",
+    "resolved_url": "https://api.crossref.org/works/10.1016%2FS0305-750X%2801%2900072-9",
+    "retrieved_utc": "2026-12-07T01:21:45.201136+00:00",
+    "sha256": "900d9124afdf79024478f55700102f5a79540203bd22df51bfcedd4fd747b80e",
+    "bytes": 14388,
+    "last_modified": null,
+    "file": "data/metadata/doi_10.1016_S0305-750X(01)00072-9.json"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1016%2Fj.jdeveco.2008.08.003",
+    "resolved_url": "https://api.crossref.org/works/10.1016%2Fj.jdeveco.2008.08.003",
+    "retrieved_utc": "2026-12-07T01:21:45.596034+00:00",
+    "sha256": "df9a3b0d7b0a3c05a5325b7aff8994283ee5c868807ebdda1751f31a0823111a",
+    "bytes": 8559,
+    "last_modified": null,
+    "file": "data/metadata/doi_10.1016_j.jdeveco.2008.08.003.json"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1023%2FA%3A1020139631000",
+    "resolved_url": "https://api.crossref.org/works/10.1023%2FA%3A1020139631000",
+    "retrieved_utc": "2026-12-07T01:21:44.613729+00:00",
+    "sha256": "13e292fd5ea0f34bcddc4592706699faa36396316ee331c63375c5bc643a1b14",
+    "bytes": 18498,
+    "last_modified": null,
+    "file": "data/metadata/doi_10.1023_A_1020139631000.json"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1257%2Faer.20130954",
+    "resolved_url": "https://api.crossref.org/works/10.1257%2Faer.20130954",
+    "retrieved_utc": "2026-12-07T01:21:45.611851+00:00",
+    "sha256": "3025da0bde62c697108b2c9eb0072e677f14cd1e5b7fbabf0ddc49b557291754",
+    "bytes": 6468,
+    "last_modified": null,
+    "file": "data/metadata/doi_10.1257_aer.20130954.json"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.2307%2F1884513",
+    "resolved_url": "https://api.crossref.org/works/10.2307%2F1884513",
+    "retrieved_utc": "2026-12-07T01:21:43.973087+00:00",
+    "sha256": "36abcdb76a806424dc5a11ce79ab510e43df3a1fed1ec0d77bb183789aa3eeef",
+    "bytes": 1725,
+    "last_modified": null,
+    "file": "data/metadata/doi_10.2307_1884513.json"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.2307%2F1926047",
+    "resolved_url": "https://api.crossref.org/works/10.2307%2F1926047",
+    "retrieved_utc": "2026-12-07T01:21:44.298534+00:00",
+    "sha256": "94bc40c62f6ab09582111e87e9546070ed067f83b3b1cefef36d2f59284f1f36",
+    "bytes": 1508,
+    "last_modified": null,
+    "file": "data/metadata/doi_10.2307_1926047.json"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.2307%2F2118477",
+    "resolved_url": "https://api.crossref.org/works/10.2307%2F2118477",
+    "retrieved_utc": "2026-12-07T01:21:44.168291+00:00",
+    "sha256": "7b9ae26b3df1c1e7a3c94436838c38c386f2e9738949555d40c506bfb6c29368",
+    "bytes": 2061,
+    "last_modified": null,
+    "file": "data/metadata/doi_10.2307_2118477.json"
+  },
+  {
+    "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/FABVLR",
+    "registered_utc": "2026-12-07T01:27:15.663377+00:00",
+    "retrieved_utc": null,
+    "sha256": "5572393775fa8f534cbe147c3c6305f70fd156aa7dec9e232c6804b0bdb8018e",
+    "note": "Existing official file registered; original download time unknown.",
+    "file": "data/metadata/pwt_dataverse_catalog.json"
+  },
+  {
+    "url": "https://www.rug.nl/ggdc/productivity/pwt/",
+    "resolved_url": "https://www.rug.nl/ggdc/productivity/pwt/",
+    "retrieved_utc": "2026-12-07T01:21:46.770972+00:00",
+    "sha256": "773c76473fb920aa40d977f75d63a56dfd698aa609a5172cdf8cd7678089ca22",
+    "bytes": 47717,
+    "last_modified": "Mon, 07 Dec 2026 01:21:46 GMT",
+    "file": "data/metadata/pwt_landing.html"
+  },
+  {
+    "url": "https://www.worldbank.org/en/news/factsheet/2025/06/13/updated-global-poverty-lines-indonesia",
+    "resolved_url": "https://www.worldbank.org/en/news/factsheet/2025/06/13/updated-global-poverty-lines-indonesia",
+    "retrieved_utc": "2026-12-07T01:21:46.719264+00:00",
+    "sha256": "c9edcb35a3d3d5d3137d22b287a0be08386fe77942aee1de74636759a859841a",
+    "bytes": 31297,
+    "last_modified": "Wed, 18 Nov 2026 06:40:29 GMT",
+    "file": "data/metadata/wb_poverty_lines.html"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/indicator/NE.GDI.TOTL.ZS?format=json",
+    "resolved_url": "https://api.worldbank.org/v2/indicator/NE.GDI.TOTL.ZS?format=json",
+    "retrieved_utc": "2026-12-07T01:21:41.347012+00:00",
+    "sha256": "ca424dd8dac40839e4c48353ba5b9bb3d0344a44ba22edac002762b49f1cc82b",
+    "bytes": 852,
+    "last_modified": "Sun, 06 Dec 2026 11:04:58 GMT",
+    "file": "data/metadata/wdi_definition_NE.GDI.TOTL.ZS.json"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.KD?format=json",
+    "resolved_url": "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.KD?format=json",
+    "retrieved_utc": "2026-12-07T01:21:42.692067+00:00",
+    "sha256": "46689488cd435920647264ede1bfb2d4b51b09800fb36f3d3b1422a0b11ea49d",
+    "bytes": 1100,
+    "last_modified": "Sun, 06 Dec 2026 09:33:36 GMT",
+    "file": "data/metadata/wdi_definition_NY.GDP.PCAP.KD.json"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/indicator/NY.GNS.ICTR.ZS?format=json",
+    "resolved_url": "https://api.worldbank.org/v2/indicator/NY.GNS.ICTR.ZS?format=json",
+    "retrieved_utc": "2026-12-07T01:21:41.347119+00:00",
+    "sha256": "411bfde8124e2ea43836ffbdb34890efcc198317b925f308b49bd974c954fc0a",
+    "bytes": 934,
+    "last_modified": "Sun, 06 Dec 2026 09:45:01 GMT",
+    "file": "data/metadata/wdi_definition_NY.GNS.ICTR.ZS.json"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/indicator/SI.POV.DDAY?format=json",
+    "resolved_url": "https://api.worldbank.org/v2/indicator/SI.POV.DDAY?format=json",
+    "retrieved_utc": "2026-12-07T01:21:43.283408+00:00",
+    "sha256": "ad5ff599e5d33978cbd5fe9b9f96bac98ea150dafb64fcf5066dac11369ef389",
+    "bytes": 1287,
+    "last_modified": "Sun, 06 Dec 2026 20:10:30 GMT",
+    "file": "data/metadata/wdi_definition_SI.POV.DDAY.json"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/indicator/SI.POV.NAHC?format=json",
+    "resolved_url": "https://api.worldbank.org/v2/indicator/SI.POV.NAHC?format=json",
+    "retrieved_utc": "2026-12-07T01:21:42.740283+00:00",
+    "sha256": "ededac5afbec462ef894a27656525dbb826becfc1846d950c2a8de65815f55e5",
+    "bytes": 1000,
+    "last_modified": "Sun, 06 Dec 2026 11:32:23 GMT",
+    "file": "data/metadata/wdi_definition_SI.POV.NAHC.json"
+  }
+]

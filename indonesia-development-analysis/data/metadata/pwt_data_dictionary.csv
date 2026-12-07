@@ -1,0 +1,9 @@
+Variable name,Variable definition
+pop,Population (in millions)
+emp,Number of persons engaged (in millions)
+hc,"Human capital index, based on years of schooling and returns to education; see Human capital in PWT9."
+rgdpna,Real GDP at constant 2021 national prices (in mil. 2021US$)
+rnna,Capital stock at constant 2021 national prices (in mil. 2021US$)
+rtfpna,TFP at constant national prices (2021=1)
+labsh,Share of labour compensation in GDP at current national prices
+delta,Average depreciation rate of the capital stock

@@ -1,0 +1,21 @@
+country: IDN
+historical_start: 1970
+solow_end: 2023
+poverty_start: 2000
+poverty_end: 2026
+national_poverty_consistent_start: 2006
+calibration:
+  baseline: [2000, 2019]
+  alternatives: [[1983, 1996], [2010, 2019], [2000, 2023]]
+simulation:
+  years: 50
+  points: 501
+  initial_fraction_of_baseline_steady_state: 0.5
+paths:
+  raw: data/raw
+  processed: data/processed
+  metadata: data/metadata
+  outputs: outputs
+network:
+  timeout: 120
+  retries: 3

@@ -1,0 +1,15 @@
+{
+  "growth_reconciliation_max_abs_error": 0.0,
+  "baseline_poverty_elasticity": -1.409324748522458,
+  "two_sided_p": 0.0013350733411565353,
+  "one_sided_p_negative": 0.0006675366705782677,
+  "regression_n": 19,
+  "regression_first_growth_year": 2007,
+  "regression_last_growth_year": 2025,
+  "gdp_log_growth_pct": 5.473390712797612,
+  "capital_contribution_log_pp": 3.1925543015456173,
+  "labour_contribution_log_pp": 1.315902977356695,
+  "tfp_contribution_log_pp": 0.9649334338952996,
+  "tfp_correlation": 0.9624672360864044,
+  "figures": 34
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.mplconfig/
+.jupyter_runtime/
+.ipython/
+.pytest_cache/
+.ipynb_checkpoints/
+*.part
+.DS_Store

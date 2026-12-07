@@ -1,0 +1,8 @@
+{
+  "url": "https://api.worldbank.org/v2/indicator/SI.POV.DDAY?format=json",
+  "resolved_url": "https://api.worldbank.org/v2/indicator/SI.POV.DDAY?format=json",
+  "retrieved_utc": "2026-12-07T01:21:43.283408+00:00",
+  "sha256": "ad5ff599e5d33978cbd5fe9b9f96bac98ea150dafb64fcf5066dac11369ef389",
+  "bytes": 1287,
+  "last_modified": "Sun, 06 Dec 2026 20:10:30 GMT"
+}

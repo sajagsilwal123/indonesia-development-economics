@@ -1,0 +1,7 @@
+{
+  "url": "https://api.worldbank.org/v2/country/IDN/indicator/SI.POV.NAHC?format=json&per_page=20000&footnote=y",
+  "registered_utc": "2026-12-07T01:21:41.352411+00:00",
+  "retrieved_utc": null,
+  "sha256": "a95b17a6c3899a8748014a7529a35141ed64ca786147f9961c777b53f39d6368",
+  "note": "Existing official file registered; original download time unknown."
+}

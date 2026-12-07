@@ -1,0 +1,8 @@
+{
+  "url": "https://api.worldbank.org/v2/indicator/NY.GNS.ICTR.ZS?format=json",
+  "resolved_url": "https://api.worldbank.org/v2/indicator/NY.GNS.ICTR.ZS?format=json",
+  "retrieved_utc": "2026-12-07T01:21:41.347119+00:00",
+  "sha256": "411bfde8124e2ea43836ffbdb34890efcc198317b925f308b49bd974c954fc0a",
+  "bytes": 934,
+  "last_modified": "Sun, 06 Dec 2026 09:45:01 GMT"
+}

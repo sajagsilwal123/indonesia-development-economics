@@ -1,0 +1,43 @@
+{
+  "numerical_files_compared": 17,
+  "changed_files": [],
+  "all_identical": true,
+  "notebooks": [
+    {
+      "notebook": "01_data_collection.ipynb",
+      "code_cells": 3,
+      "executed": true,
+      "errors": 0
+    },
+    {
+      "notebook": "02_data_preprocessing.ipynb",
+      "code_cells": 3,
+      "executed": true,
+      "errors": 0
+    },
+    {
+      "notebook": "03_descriptive_analysis.ipynb",
+      "code_cells": 3,
+      "executed": true,
+      "errors": 0
+    },
+    {
+      "notebook": "04_solow_growth_model.ipynb",
+      "code_cells": 3,
+      "executed": true,
+      "errors": 0
+    },
+    {
+      "notebook": "05_growth_poverty_regression.ipynb",
+      "code_cells": 3,
+      "executed": true,
+      "errors": 0
+    },
+    {
+      "notebook": "06_results_summary.ipynb",
+      "code_cells": 3,
+      "executed": true,
+      "errors": 0
+    }
+  ]
+}

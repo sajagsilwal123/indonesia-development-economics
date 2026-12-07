@@ -1,0 +1,8 @@
+{
+  "url": "https://api.worldbank.org/v2/indicator/NE.GDI.TOTL.ZS?format=json",
+  "resolved_url": "https://api.worldbank.org/v2/indicator/NE.GDI.TOTL.ZS?format=json",
+  "retrieved_utc": "2026-12-07T01:21:41.347012+00:00",
+  "sha256": "ca424dd8dac40839e4c48353ba5b9bb3d0344a44ba22edac002762b49f1cc82b",
+  "bytes": 852,
+  "last_modified": "Sun, 06 Dec 2026 11:04:58 GMT"
+}

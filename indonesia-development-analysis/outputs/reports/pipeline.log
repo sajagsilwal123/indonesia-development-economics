@@ -1,0 +1,117 @@
+2026-12-07 09:27:15,662 INFO Collecting and verifying official datasets
+2026-12-07 09:27:15,664 INFO Cache: pwt_dataverse_catalog.json
+2026-12-07 09:27:15,670 INFO Cache: pwt110.xlsx
+2026-12-07 09:27:15,676 INFO Cache: wdi_NY.GNS.ICTR.ZS.json
+2026-12-07 09:27:15,677 INFO Cache: wdi_definition_NY.GNS.ICTR.ZS.json
+2026-12-07 09:27:15,678 INFO Cache: wdi_NE.GDI.TOTL.ZS.json
+2026-12-07 09:27:15,680 INFO Cache: wdi_definition_NE.GDI.TOTL.ZS.json
+2026-12-07 09:27:15,682 INFO Cache: wdi_NY.GDP.PCAP.KD.json
+2026-12-07 09:27:15,683 INFO Cache: wdi_definition_NY.GDP.PCAP.KD.json
+2026-12-07 09:27:15,683 INFO Cache: wdi_SI.POV.NAHC.json
+2026-12-07 09:27:15,684 INFO Cache: wdi_definition_SI.POV.NAHC.json
+2026-12-07 09:27:15,685 INFO Cache: wdi_SI.POV.DDAY.json
+2026-12-07 09:27:15,686 INFO Cache: wdi_definition_SI.POV.DDAY.json
+2026-12-07 09:27:15,687 WARNING Documentation previously unavailable: pwt110_user_guide.pdf; see manual instructions.
+2026-12-07 09:27:15,687 WARNING Documentation previously unavailable: pwt110_whats_new.pdf; see manual instructions.
+2026-12-07 09:27:15,688 INFO Cache: pwt_landing.html
+2026-12-07 09:27:15,689 WARNING Documentation previously unavailable: bps_poverty_methodology.html; see manual instructions.
+2026-12-07 09:27:15,690 INFO Cache: wb_poverty_lines.html
+2026-12-07 09:27:15,691 INFO Cache: doi_10.2307_1884513.json
+2026-12-07 09:27:15,692 INFO Cache: doi_10.2307_1926047.json
+2026-12-07 09:27:15,693 INFO Cache: doi_10.2307_2118477.json
+2026-12-07 09:27:15,694 INFO Cache: doi_10.1023_A_1020139631000.json
+2026-12-07 09:27:15,695 INFO Cache: doi_10.1016_S0305-750X(01)00072-9.json
+2026-12-07 09:27:15,696 INFO Cache: doi_10.1016_j.jdeveco.2008.08.003.json
+2026-12-07 09:27:15,696 INFO Cache: doi_10.1257_aer.20130954.json
+2026-12-07 09:27:21,175 INFO Estimating national poverty OLS and prespecified robustness checks
+2026-12-07 09:27:21,266 INFO Exporting research and presentation figures (PNG/SVG/PDF)
+2026-12-07 09:27:27,855 WARNING Matplotlib is building the font cache; this may take a moment.
+2026-12-07 09:27:46,447 INFO Failed to extract font properties from /System/Library/Fonts/Supplemental/NISC18030.ttf: Non-scalable fonts are not supported
+2026-12-07 09:27:46,509 INFO Failed to extract font properties from /System/Library/Fonts/LastResort.otf: tuple indices must be integers or slices, not str
+2026-12-07 09:27:46,525 INFO Failed to extract font properties from /System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc: FT_Open_Face (ft2font.cpp line 200) failed with error 0x02: unknown file format
+2026-12-07 09:27:46,682 INFO Failed to extract font properties from /System/Library/Fonts/Apple Color Emoji.ttc: Non-scalable fonts are not supported
+2026-12-07 09:27:46,801 INFO generated new fontManager
+2026-12-07 09:28:00,002 INFO Complete. Reports: /Users/sajagsilwal/Desktop/PHBS/1st Sem/2nd Module/Development Economics/Indonesia Case study presentation/indonesia-development-analysis/outputs/reports
+2026-12-07 09:30:12,282 INFO Collecting and verifying official datasets
+2026-12-07 09:30:12,284 INFO Cache: pwt_dataverse_catalog.json
+2026-12-07 09:30:12,291 INFO Cache: pwt110.xlsx
+2026-12-07 09:30:12,297 INFO Cache: wdi_NY.GNS.ICTR.ZS.json
+2026-12-07 09:30:12,298 INFO Cache: wdi_definition_NY.GNS.ICTR.ZS.json
+2026-12-07 09:30:12,299 INFO Cache: wdi_NE.GDI.TOTL.ZS.json
+2026-12-07 09:30:12,299 INFO Cache: wdi_definition_NE.GDI.TOTL.ZS.json
+2026-12-07 09:30:12,300 INFO Cache: wdi_NY.GDP.PCAP.KD.json
+2026-12-07 09:30:12,301 INFO Cache: wdi_definition_NY.GDP.PCAP.KD.json
+2026-12-07 09:30:12,302 INFO Cache: wdi_SI.POV.NAHC.json
+2026-12-07 09:30:12,303 INFO Cache: wdi_definition_SI.POV.NAHC.json
+2026-12-07 09:30:12,304 INFO Cache: wdi_SI.POV.DDAY.json
+2026-12-07 09:30:12,304 INFO Cache: wdi_definition_SI.POV.DDAY.json
+2026-12-07 09:30:12,305 WARNING Documentation previously unavailable: pwt110_user_guide.pdf; see manual instructions.
+2026-12-07 09:30:12,306 WARNING Documentation previously unavailable: pwt110_whats_new.pdf; see manual instructions.
+2026-12-07 09:30:12,307 INFO Cache: pwt_landing.html
+2026-12-07 09:30:12,307 WARNING Documentation previously unavailable: bps_poverty_methodology.html; see manual instructions.
+2026-12-07 09:30:12,308 INFO Cache: wb_poverty_lines.html
+2026-12-07 09:30:12,309 INFO Cache: doi_10.2307_1884513.json
+2026-12-07 09:30:12,310 INFO Cache: doi_10.2307_1926047.json
+2026-12-07 09:30:12,311 INFO Cache: doi_10.2307_2118477.json
+2026-12-07 09:30:12,312 INFO Cache: doi_10.1023_A_1020139631000.json
+2026-12-07 09:30:12,313 INFO Cache: doi_10.1016_S0305-750X(01)00072-9.json
+2026-12-07 09:30:12,314 INFO Cache: doi_10.1016_j.jdeveco.2008.08.003.json
+2026-12-07 09:30:12,315 INFO Cache: doi_10.1257_aer.20130954.json
+2026-12-07 09:30:17,464 INFO Estimating national poverty OLS and prespecified robustness checks
+2026-12-07 09:30:17,559 INFO Complete. Reports: /Users/sajagsilwal/Desktop/PHBS/1st Sem/2nd Module/Development Economics/Indonesia Case study presentation/indonesia-development-analysis/outputs/reports
+2026-12-07 09:31:36,515 INFO Collecting and verifying official datasets
+2026-12-07 09:31:36,516 INFO Cache: pwt_dataverse_catalog.json
+2026-12-07 09:31:36,521 INFO Cache: pwt110.xlsx
+2026-12-07 09:31:36,526 INFO Cache: wdi_NY.GNS.ICTR.ZS.json
+2026-12-07 09:31:36,527 INFO Cache: wdi_definition_NY.GNS.ICTR.ZS.json
+2026-12-07 09:31:36,528 INFO Cache: wdi_NE.GDI.TOTL.ZS.json
+2026-12-07 09:31:36,529 INFO Cache: wdi_definition_NE.GDI.TOTL.ZS.json
+2026-12-07 09:31:36,530 INFO Cache: wdi_NY.GDP.PCAP.KD.json
+2026-12-07 09:31:36,531 INFO Cache: wdi_definition_NY.GDP.PCAP.KD.json
+2026-12-07 09:31:36,532 INFO Cache: wdi_SI.POV.NAHC.json
+2026-12-07 09:31:36,533 INFO Cache: wdi_definition_SI.POV.NAHC.json
+2026-12-07 09:31:36,534 INFO Cache: wdi_SI.POV.DDAY.json
+2026-12-07 09:31:36,535 INFO Cache: wdi_definition_SI.POV.DDAY.json
+2026-12-07 09:31:36,536 WARNING Documentation previously unavailable: pwt110_user_guide.pdf; see manual instructions.
+2026-12-07 09:31:36,537 WARNING Documentation previously unavailable: pwt110_whats_new.pdf; see manual instructions.
+2026-12-07 09:31:36,538 INFO Cache: pwt_landing.html
+2026-12-07 09:31:36,538 WARNING Documentation previously unavailable: bps_poverty_methodology.html; see manual instructions.
+2026-12-07 09:31:36,539 INFO Cache: wb_poverty_lines.html
+2026-12-07 09:31:36,540 INFO Cache: doi_10.2307_1884513.json
+2026-12-07 09:31:36,541 INFO Cache: doi_10.2307_1926047.json
+2026-12-07 09:31:36,542 INFO Cache: doi_10.2307_2118477.json
+2026-12-07 09:31:36,543 INFO Cache: doi_10.1023_A_1020139631000.json
+2026-12-07 09:31:36,544 INFO Cache: doi_10.1016_S0305-750X(01)00072-9.json
+2026-12-07 09:31:36,544 INFO Cache: doi_10.1016_j.jdeveco.2008.08.003.json
+2026-12-07 09:31:36,545 INFO Cache: doi_10.1257_aer.20130954.json
+2026-12-07 09:31:41,692 INFO Estimating national poverty OLS and prespecified robustness checks
+2026-12-07 09:31:41,773 INFO Exporting research and presentation figures (PNG/SVG/PDF)
+2026-12-07 09:31:53,126 INFO Complete. Reports: /Users/sajagsilwal/Desktop/PHBS/1st Sem/2nd Module/Development Economics/Indonesia Case study presentation/indonesia-development-analysis/outputs/reports
+2026-12-07 09:32:16,192 INFO Collecting and verifying official datasets
+2026-12-07 09:32:16,193 INFO Cache: pwt_dataverse_catalog.json
+2026-12-07 09:32:16,199 INFO Cache: pwt110.xlsx
+2026-12-07 09:32:16,204 INFO Cache: wdi_NY.GNS.ICTR.ZS.json
+2026-12-07 09:32:16,205 INFO Cache: wdi_definition_NY.GNS.ICTR.ZS.json
+2026-12-07 09:32:16,206 INFO Cache: wdi_NE.GDI.TOTL.ZS.json
+2026-12-07 09:32:16,207 INFO Cache: wdi_definition_NE.GDI.TOTL.ZS.json
+2026-12-07 09:32:16,208 INFO Cache: wdi_NY.GDP.PCAP.KD.json
+2026-12-07 09:32:16,210 INFO Cache: wdi_definition_NY.GDP.PCAP.KD.json
+2026-12-07 09:32:16,211 INFO Cache: wdi_SI.POV.NAHC.json
+2026-12-07 09:32:16,212 INFO Cache: wdi_definition_SI.POV.NAHC.json
+2026-12-07 09:32:16,213 INFO Cache: wdi_SI.POV.DDAY.json
+2026-12-07 09:32:16,214 INFO Cache: wdi_definition_SI.POV.DDAY.json
+2026-12-07 09:32:16,214 WARNING Documentation previously unavailable: pwt110_user_guide.pdf; see manual instructions.
+2026-12-07 09:32:16,215 WARNING Documentation previously unavailable: pwt110_whats_new.pdf; see manual instructions.
+2026-12-07 09:32:16,215 INFO Cache: pwt_landing.html
+2026-12-07 09:32:16,216 WARNING Documentation previously unavailable: bps_poverty_methodology.html; see manual instructions.
+2026-12-07 09:32:16,217 INFO Cache: wb_poverty_lines.html
+2026-12-07 09:32:16,218 INFO Cache: doi_10.2307_1884513.json
+2026-12-07 09:32:16,218 INFO Cache: doi_10.2307_1926047.json
+2026-12-07 09:32:16,219 INFO Cache: doi_10.2307_2118477.json
+2026-12-07 09:32:16,220 INFO Cache: doi_10.1023_A_1020139631000.json
+2026-12-07 09:32:16,221 INFO Cache: doi_10.1016_S0305-750X(01)00072-9.json
+2026-12-07 09:32:16,221 INFO Cache: doi_10.1016_j.jdeveco.2008.08.003.json
+2026-12-07 09:32:16,222 INFO Cache: doi_10.1257_aer.20130954.json
+2026-12-07 09:32:21,410 INFO Estimating national poverty OLS and prespecified robustness checks
+2026-12-07 09:32:21,490 INFO Exporting research and presentation figures (PNG/SVG/PDF)
+2026-12-07 09:32:32,865 INFO Complete. Reports: /Users/sajagsilwal/Desktop/PHBS/1st Sem/2nd Module/Development Economics/Indonesia Case study presentation/indonesia-development-analysis/outputs/reports

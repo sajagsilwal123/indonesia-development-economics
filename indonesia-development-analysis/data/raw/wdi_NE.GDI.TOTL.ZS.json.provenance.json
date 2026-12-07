@@ -1,0 +1,8 @@
+{
+  "url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS?format=json&per_page=20000&footnote=y",
+  "resolved_url": "https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS?format=json&per_page=20000&footnote=y",
+  "retrieved_utc": "2026-12-07T01:21:42.768031+00:00",
+  "sha256": "cb36c433a9696b6d0eecc63eb0b4815118a0b037a7798dbc9ad1be685eafe2ba",
+  "bytes": 15930,
+  "last_modified": "Mon, 07 Dec 2026 01:21:42 GMT"
+}
